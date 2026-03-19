@@ -1,0 +1,8 @@
+# Không cho phép xem danh sách thư mục
+Options -Indexes
+
+# Bảo vệ thư mục uploads - chỉ cho tải file .xlsx
+<FilesMatch "\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>

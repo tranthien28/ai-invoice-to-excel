@@ -1,0 +1,24 @@
+# OS junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# PHP / Composer
+vendor/
+composer.lock
+.phpunit.result.cache
+
+# Project specific: Sheet
+/sheet/uploads/*
+!/sheet/uploads/materials.json
+/sheet/config.php
+
+# Project specific: Affiliate
+# (Nếu sau này bạn có tạo thêm file config hoặc log riêng cho affiliate)
+/affiliate/*.log
+/affiliate/config.php
+
+# WordPress (Nếu bạn push cả core, nhưng thường Portfolio chỉ push plugin/theme)
+# wp-config.php
+# wp-content/uploads/

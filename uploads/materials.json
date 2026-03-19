@@ -1,0 +1,5442 @@
+[
+    {
+        "ma_vt": "COHAN90",
+        "ten_vt": "Co hàn 90 inox 304 DN50",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "THEP10",
+        "ten_vt": "Thép U100",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "DX003",
+        "ten_vt": "Dây xương cá",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TH021",
+        "ten_vt": "Thép hộp",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BA001",
+        "ten_vt": "Biến áp",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "BD024",
+        "ten_vt": "Bơm đẩy cao",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BN004",
+        "ten_vt": "Bộ nối thanh thủy lực",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "BO012",
+        "ten_vt": "Bộ hẹn giờ",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BO022",
+        "ten_vt": "Bơm quay tay bằng nhựa PP",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BO023",
+        "ten_vt": "Bơm Ebara MATRIX\/I18-5T\/4 IE3",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "BT003",
+        "ten_vt": "Bơm trục vít",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "BT016",
+        "ten_vt": "Bơm tự động công tắc điện tử",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BT017",
+        "ten_vt": "Biến tần, 0.75KW, 3P,380V ATV310H075N4E",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CD005",
+        "ten_vt": "Cầu dao tự động dạng khối",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CL002",
+        "ten_vt": "Cột lọc",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CT022",
+        "ten_vt": "Công tắc hẹn giờ kỹ thuật số",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DC036",
+        "ten_vt": "Decal",
+        "dvt": "tấm"
+    },
+    {
+        "ma_vt": "DC015",
+        "ten_vt": "Đuôi chuột",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DC040",
+        "ten_vt": "Động cơ điện 2.2KW",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DK006",
+        "ten_vt": "ĐẦU KẸP",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DM011",
+        "ten_vt": "6\" Máy mài 2 đá BG61502",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "HR004",
+        "ten_vt": "Hợp rỗng bằng nhựa Boxco IP67, BC-AGQ-405016G, 300x400x160mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "HR005",
+        "ten_vt": "Hợp rỗng bằng nhựa Boxco IP67, 80x130x70mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KD005",
+        "ten_vt": "Khỏi động từ",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KH006",
+        "ten_vt": "Khung inox",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "BR002",
+        "ten_vt": "LA 18KV,10KA",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LD004",
+        "ten_vt": "Lưỡi dao CNC MGMN300",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LG001",
+        "ten_vt": "Bộ Lục Giác",
+        "dvt": "bo"
+    },
+    {
+        "ma_vt": "LL011",
+        "ten_vt": "Lõi lọc nước thẩm thấu ngược RO, hiệu Vontron, model: ULP21- 4040T (4inchx40inch), dùng trong hệ thống lọc nước. Hàng mới 100%",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DN015",
+        "ten_vt": "Lọc Y một chiều UPVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MB015",
+        "ten_vt": "Máy bơm nước Showfou SHL2-15",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MC013",
+        "ten_vt": "Máy cắt góc",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "MD004",
+        "ten_vt": "Mảnh dao",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "MM001",
+        "ten_vt": "Máy mài góc",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MM003",
+        "ten_vt": "Máy mài thẳng hiêu DCA ASS125B cs 710W",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MN005",
+        "ten_vt": "Máy nén khí lắp trên khung có bánh xe di chuyển",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "MT006",
+        "ten_vt": "Mô tơ giảm tốc",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "MV004",
+        "ten_vt": "Máy vặn vít cầm tay hoạt động bằng pin",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "NO001",
+        "ten_vt": "Nối PVC",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "NT003",
+        "ten_vt": "Nối thẳng",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "OC007",
+        "ten_vt": "Ống cao su thủy lực",
+        "dvt": "ống"
+    },
+    {
+        "ma_vt": "ON010",
+        "ten_vt": "Ống nhựa cứng trong suốt UPVC SCH.40 dài 3m phi 2",
+        "dvt": "ong"
+    },
+    {
+        "ma_vt": "ON037",
+        "ten_vt": "Ống nhựa Mica",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "ON038",
+        "ten_vt": "Ống nhựa cứng UPVC",
+        "dvt": "ống"
+    },
+    {
+        "ma_vt": "OT003",
+        "ten_vt": "Ống trong suốt nhựa UPVC",
+        "dvt": "ống"
+    },
+    {
+        "ma_vt": "TB015",
+        "ten_vt": "Thiết bị trộn tĩnh UPVC",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "KE007",
+        "ten_vt": "Keo silicon",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TL002",
+        "ten_vt": "Thanh la đúc",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "TR005",
+        "ten_vt": "Thùng rỗng chứa hóa chất 500lit model: CEN500B-M127N",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "TR007",
+        "ten_vt": "Thùng rỗng chứa hóa chất 50 lít",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "VT004",
+        "ten_vt": "Vỏ tủ 1 lớp cửa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BC016",
+        "ten_vt": "Bồn chứa inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BD001",
+        "ten_vt": "Bơm định lượng",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "BL013",
+        "ten_vt": "Bìa lỗ 400g",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BM009",
+        "ten_vt": "Bộ mũi khoan",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "BO013",
+        "ten_vt": "Bộ đếm giờ",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CB005",
+        "ten_vt": "Cảm biến tiệm cận",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CD014",
+        "ten_vt": "Co điếu inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DC026",
+        "ten_vt": "Bộ đóng chữ",
+        "dvt": "bo"
+    },
+    {
+        "ma_vt": "DN014",
+        "ten_vt": "Đầu nối ren ngoài UPVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DN015",
+        "ten_vt": "Đầu nối socket",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "DP003",
+        "ten_vt": "Dao phay",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DT013",
+        "ten_vt": "Dò tâm cơ",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KE008",
+        "ten_vt": "Keo Epoxy",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "KM004",
+        "ten_vt": "Kìm mỏ quạ",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LC005",
+        "ten_vt": "Lưỡi cưa KL dùng cho máy cưa GCKL-27",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "LY003",
+        "ten_vt": "Lọc y một chiều UPVC\/EPDM 3\/4 DN20",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MC012",
+        "ten_vt": "MCB bảo vệ quá tải và ngắn mạch",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MI003",
+        "ten_vt": "Mực in",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "MK003",
+        "ten_vt": "Máy khoan",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MK009",
+        "ten_vt": "Mũi khoan 6.0",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BL013",
+        "ten_vt": "Phụ kiện đường ống",
+        "dvt": "bo"
+    },
+    {
+        "ma_vt": "PT004",
+        "ten_vt": "Phụ tùng lọc nước, lưu lượng kế",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "QT002",
+        "ten_vt": "Quạt treo",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "SO004",
+        "ten_vt": "Sơn dầu",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "DK006",
+        "ten_vt": "Tấm cao su",
+        "dvt": "mét"
+    },
+    {
+        "ma_vt": "TG005",
+        "ten_vt": "Thước góc",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "GC001",
+        "ten_vt": "Thép hộp vuông",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "VA017",
+        "ten_vt": "Van kim 1\/4 inox 316",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VD002",
+        "ten_vt": "Vòng đệm",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "BL014",
+        "ten_vt": "Bút lông bảng WB03",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "BT004",
+        "ten_vt": "Biến tần",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CT023",
+        "ten_vt": "Chữ thập nhựa U-PVC",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "DC029",
+        "ten_vt": "Dụng cụ bơm dung dịch sát khuẩn bằng tay",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DC034",
+        "ten_vt": "Dụng cụ đo lưu lượng của béc tưới nhỏ giọt 1 (600-6000) model LZB-32S-288",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DC037",
+        "ten_vt": "Dụng cụ đo áp suất",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "GH001",
+        "ten_vt": "Giảm hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MP001",
+        "ten_vt": "Máy phun rửa cao áp",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "MT013",
+        "ten_vt": "Mattit",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "NN003",
+        "ten_vt": "Nút nhấn",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "ON011",
+        "ten_vt": "Ống nhựa cứng trong suốt UPVC SCH.40 dài 3m phi 1",
+        "dvt": "ong"
+    },
+    {
+        "ma_vt": "TC008",
+        "ten_vt": "Thước cuốn thép",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TR001",
+        "ten_vt": "TARO",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "MK012",
+        "ten_vt": "Mũi khoan tâm 3",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VA032",
+        "ten_vt": "Van nhựa UpVc, loại 1 chiều TUBCV-EPDM, phi 3\/4 in",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VC006",
+        "ten_vt": "Van cửa",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CD015",
+        "ten_vt": "Cầu dao tép chống giật",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CN007",
+        "ten_vt": "Can nhựa 1 lít",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CO013",
+        "ten_vt": "Coller ER kẹp",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DB002",
+        "ten_vt": "Đèn báo",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DC024",
+        "ten_vt": "Dụng cụ đo lưu lượng của béc phun",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "HI001",
+        "ten_vt": "Hộp inox (cây)",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "KE001",
+        "ten_vt": "Keo",
+        "dvt": "lon"
+    },
+    {
+        "ma_vt": "KE009",
+        "ten_vt": "Keo chống thấm",
+        "dvt": "lon"
+    },
+    {
+        "ma_vt": "LA002",
+        "ten_vt": "LA 21KV, 10KA",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MB003",
+        "ten_vt": "Mặt bích",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "NG004",
+        "ten_vt": "Nối giảm nhựa U-PVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "RL005",
+        "ten_vt": "Rờ le + đế RN4S-NL-A230",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "RL011",
+        "ten_vt": "Rơ le báo mức FS-3A",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TB009",
+        "ten_vt": "Thiết bị đo lưu lượng nước, không dùng điện",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VD004",
+        "ten_vt": "Van điện từ",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VE002",
+        "ten_vt": "Vê inox",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "VT007",
+        "ten_vt": "Van tay",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "HR003",
+        "ten_vt": "Hợp rỗng bằng nhựa Boxco IP67, BC-AGQ-304015G, 300x400x150mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LO004",
+        "ten_vt": "Lơi",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CN006",
+        "ten_vt": "Màng PE 4kg",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "MT010",
+        "ten_vt": "Ma tít trám khe",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "QH003",
+        "ten_vt": "Que hàn KOBE",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "SK003",
+        "ten_vt": "Súng khò nhiệt",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TN008",
+        "ten_vt": "Tuốc nơ vít bake",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Tuýp pha mattit ATM vàng 3.5kg",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "VA031",
+        "ten_vt": "Van nhựa UpVc, loại bi TUBV-EPDM, phi 3\/4 in",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VB005",
+        "ten_vt": "Van bi ren inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BR005",
+        "ten_vt": "Bít rời nhựa",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "CD002",
+        "ten_vt": "Cổ dê",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CH009",
+        "ten_vt": "Chén hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DB010",
+        "ten_vt": "Đánh bóng",
+        "dvt": "tá"
+    },
+    {
+        "ma_vt": "MA003",
+        "ten_vt": "Màng PE",
+        "dvt": "cuon"
+    },
+    {
+        "ma_vt": "NL003",
+        "ten_vt": "Nẹp lỗ",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "ON033",
+        "ten_vt": "Ống 2 đầu ren",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BN005",
+        "ten_vt": "Bơm nước",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BO021",
+        "ten_vt": "Bộ ngắt mạch an toàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DC039",
+        "ten_vt": "Dụng cụ đo lưu lượng của béc tưới nhỏ giọt 1\/2 (100-1000) model LZB-15S-280",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DT012",
+        "ten_vt": "Dao tiện",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LY001",
+        "ten_vt": "Lọc Y",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "NK003",
+        "ten_vt": "Nắp khóa PVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "NR005",
+        "ten_vt": "Nối Ren ngoài",
+        "dvt": "khúc"
+    },
+    {
+        "ma_vt": "VA021",
+        "ten_vt": "Van 1 chiều trong, kiểu lọc Y, PVC\/EPDM 1\/2 DN15 mã EY-151-005",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DO001",
+        "ten_vt": "Đồng thau",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "MB014",
+        "ten_vt": "Mặt bích inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "NI002",
+        "ten_vt": "Nắp inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "SK001",
+        "ten_vt": "Sơn chống rỉ",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "CN013",
+        "ten_vt": "Co nối ống UPVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DH002",
+        "ten_vt": "Đồng hồ đo áp suất",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "RL004",
+        "ten_vt": "Rờ le nhiệt",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VA009",
+        "ten_vt": "Van 1 chiều trong",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DV006",
+        "ten_vt": "Dây đai vải",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BK007",
+        "ten_vt": "Băng keo điện",
+        "dvt": "lốc"
+    },
+    {
+        "ma_vt": "CN006",
+        "ten_vt": "Can nhựa 2 lít",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DB013",
+        "ten_vt": "Chất đánh bóng cana 200G",
+        "dvt": "tá"
+    },
+    {
+        "ma_vt": "DK005",
+        "ten_vt": "Đai kẹp ống UPVC",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "DT015",
+        "ten_vt": "Dao thép gió (3mm)",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KH002",
+        "ten_vt": "Khóa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LC007",
+        "ten_vt": "Lưỡi cắt - DCMT11T304HQ (CA525)",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LD001",
+        "ten_vt": "Long đền",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LD005",
+        "ten_vt": "Lưỡi dao CNC VNMG160404",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MA005",
+        "ten_vt": "Màng PE 3kg",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "MK012",
+        "ten_vt": "Mũi khoan tâm 3",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "NH001",
+        "ten_vt": "Nhựa",
+        "dvt": "met"
+    },
+    {
+        "ma_vt": "QH005",
+        "ten_vt": "Que hàn INOX G308 D2.0 12kg\/Thùng GEMINI mm",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "VA023",
+        "ten_vt": "Van an toàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VI001",
+        "ten_vt": "Vuông inox",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "DT013",
+        "ten_vt": "Nối bồn",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TK001",
+        "ten_vt": "Thép không rỉ(Inox)",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BK008",
+        "ten_vt": "Băng keo 5F",
+        "dvt": "cuộn"
+    },
+    {
+        "ma_vt": "CR006",
+        "ten_vt": "Co ren",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CT023",
+        "ten_vt": "Đầu khẩu vặn ốc",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "SA001",
+        "ten_vt": "Sắt",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "PC005",
+        "ten_vt": "Phim cách điện 1mm*1m*2m",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "DT001",
+        "ten_vt": "Đầu tuýp",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DC001",
+        "ten_vt": "Đá cắt",
+        "dvt": "viên"
+    },
+    {
+        "ma_vt": "TG004",
+        "ten_vt": "Tê giảm",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VL003",
+        "ten_vt": "Vải lau dầu T",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "CD006",
+        "ten_vt": "Cầu dao tự động",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "OI004",
+        "ten_vt": "Ống Ionx 304 1 tấc",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DN004",
+        "ten_vt": "Đầu nối ren đực",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "DO005",
+        "ten_vt": "Đồng thau dạng thanh",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "GC001",
+        "ten_vt": "Giấy cách điện",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "NN002",
+        "ten_vt": "Nối nhanh",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DC008",
+        "ten_vt": "Đá cắt",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "NC003",
+        "ten_vt": "Nước châm bình",
+        "dvt": "lit"
+    },
+    {
+        "ma_vt": "CD009",
+        "ten_vt": "Co đúc T",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CH010",
+        "ten_vt": "Cút hàn inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CT020",
+        "ten_vt": "Con thỏ PVC",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "DC032",
+        "ten_vt": "Đầu chụp",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DE003",
+        "ten_vt": "Đế rờ le",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DH020",
+        "ten_vt": "Dây hàn lõi thuốc",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "HR006",
+        "ten_vt": "Hộp rỗng bằng nhựa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KC001",
+        "ten_vt": "Kìm cắt",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KC005",
+        "ten_vt": "Kéo cắt ống nước",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KE007",
+        "ten_vt": "Keo silicon",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "KE019",
+        "ten_vt": "KEO CHỐNG THẤM, CHỐNG DỘT  PROSEAL 111 ELASTOBOND - 490G",
+        "dvt": "lon"
+    },
+    {
+        "ma_vt": "KO001",
+        "ten_vt": "Kẹp ống",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "ON028",
+        "ten_vt": "Ống nhựa mềm phi 27",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "RC007",
+        "ten_vt": "Rắc co inox",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TE015",
+        "ten_vt": "Tê 21",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VA026",
+        "ten_vt": "Van PVC 27",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DV003",
+        "ten_vt": "Đồng vàng",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "MX002",
+        "ten_vt": "Măng xông ren trong",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MX004",
+        "ten_vt": "Măng xông nhựa U-PVC",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "DT004",
+        "ten_vt": "Đồng thau",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BD013",
+        "ten_vt": "Bịt đầu ren ngoài 17mm",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KE018",
+        "ten_vt": "Keo thế ron",
+        "dvt": "vĩ"
+    },
+    {
+        "ma_vt": "CR004",
+        "ten_vt": "Cà rá",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CT018",
+        "ten_vt": "Công tắc xoay 3 vị trí",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DT014",
+        "ten_vt": "Dao thép gió",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MB016",
+        "ten_vt": "Mặt bích rỗng",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "QH006",
+        "ten_vt": "Que hàn INOX G308 D3.2 12kg\/Thùng GEMINI mm",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TH018",
+        "ten_vt": "Thuốc hàn",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BD023",
+        "ten_vt": "Bộ đặt thời gian",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MX001",
+        "ten_vt": "Măng xông inox",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DG002",
+        "ten_vt": "Đầu giữu dây cáp",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "ND003",
+        "ten_vt": "Nối đồng khí nén",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BN001",
+        "ten_vt": "Bộ nắp",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "BV003",
+        "ten_vt": "Bình vệ sinh",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "CS012",
+        "ten_vt": "Chặn sắt",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DN006",
+        "ten_vt": "Đầu nối ren cái",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "VA016",
+        "ten_vt": "Van một chiều thủy lực",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "OG006",
+        "ten_vt": "Ống gen cách điện sợi thủy tinh",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "DB015",
+        "ten_vt": "Đánh bóng cana 100g",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "VA020",
+        "ten_vt": "Van 1 chiều",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "OD013",
+        "ten_vt": "Ống đồng DM",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "KE014",
+        "ten_vt": "Keo Xtraseal keo đa năng ngoài trời MS-617",
+        "dvt": "ống"
+    },
+    {
+        "ma_vt": "TE008",
+        "ten_vt": "Tê ren",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "NX001",
+        "ten_vt": "Nhám xếp",
+        "dvt": "vien"
+    },
+    {
+        "ma_vt": "GD002",
+        "ten_vt": "Giá đỡ inox",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "IN004",
+        "ten_vt": "inox 304 gia công ống",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "RL010",
+        "ten_vt": "Rờ le",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TH004",
+        "ten_vt": "Tê hàn",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "GI008",
+        "ten_vt": "Giũa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VA002",
+        "ten_vt": "Van",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CO008",
+        "ten_vt": "Côn thu nhựa U-pvc",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "KB001",
+        "ten_vt": "Kìm bấm",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KO002",
+        "ten_vt": "Bộ kẹp ống",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "MA007",
+        "ten_vt": "Màng PE 3kg",
+        "dvt": "đôi"
+    },
+    {
+        "ma_vt": "VM002",
+        "ten_vt": "Vòng miệng",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TI009",
+        "ten_vt": "tấm inox 304  4ly cuốn vòng phi 600",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CK003",
+        "ten_vt": "Chất kết dính đi từ Silicon",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "DH008",
+        "ten_vt": "Dây hơi",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "MK001",
+        "ten_vt": "Mũi khoan",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VN004",
+        "ten_vt": "Van nhựa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DH001",
+        "ten_vt": "Dây hàn",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BT010",
+        "ten_vt": "Bao tay vải",
+        "dvt": "đôi"
+    },
+    {
+        "ma_vt": "CO011",
+        "ten_vt": "Co 90",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CS011",
+        "ten_vt": "Cao su chống rung",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KH009",
+        "ten_vt": "Kẹp hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TR012",
+        "ten_vt": "T ren trong thau PVC-U",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CG002",
+        "ten_vt": "Cuộn giấy bạc phủ vải thủy tinh",
+        "dvt": "cuộn"
+    },
+    {
+        "ma_vt": "KN002",
+        "ten_vt": "Khớp nối",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TE004",
+        "ten_vt": "Tê nối nhựa UPVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CO003",
+        "ten_vt": "Co ( các loại )",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "DL003",
+        "ten_vt": "Đệm luồn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "KE010",
+        "ten_vt": "Kép",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "NT001",
+        "ten_vt": "Nhựa teplon",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "DR003",
+        "ten_vt": "Dầu rửa bình xăng con",
+        "dvt": "lon"
+    },
+    {
+        "ma_vt": "CK001",
+        "ten_vt": "Chụp khí",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "ON018",
+        "ten_vt": "Ống 140",
+        "dvt": "met"
+    },
+    {
+        "ma_vt": "CO012",
+        "ten_vt": "Co 114 M",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "ON024",
+        "ten_vt": "Ống nhựa PVC-U",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "VA001",
+        "ten_vt": "Van PVC",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VB003",
+        "ten_vt": "Van bi",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KN001",
+        "ten_vt": "Khớp nối",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "TR013",
+        "ten_vt": "T rút PVC-U",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TV003",
+        "ten_vt": "Thép vuông",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "DI011",
+        "ten_vt": "Diode chỉnh lưu",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "SO007",
+        "ten_vt": "Sơn",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "NR004",
+        "ten_vt": "Nước rửa",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "PC002",
+        "ten_vt": "Phim cách điện",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "CN012",
+        "ten_vt": "Co nhiệt",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "RI001",
+        "ten_vt": "Rive",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "MC016",
+        "ten_vt": "Mắt châu",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "RC001",
+        "ten_vt": "Rắc co",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "SO006",
+        "ten_vt": "Sơn xịt ATM",
+        "dvt": "lon"
+    },
+    {
+        "ma_vt": "DM001",
+        "ten_vt": "Đá mài",
+        "dvt": "viên"
+    },
+    {
+        "ma_vt": "TR010",
+        "ten_vt": "Thanh ray nhôm",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "NO003",
+        "ten_vt": "Nối",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "OD010",
+        "ten_vt": "Ống dẻo",
+        "dvt": "cuộn"
+    },
+    {
+        "ma_vt": "VT008",
+        "ten_vt": "Vải tráng phủ nhựa PVC",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BL015",
+        "ten_vt": "Bulong M8x30 - inox (1 thân + 1 tán + 1 lông đền)",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "CD003",
+        "ten_vt": "Cầu đấu",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "GL001",
+        "ten_vt": "Gie lau",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "KD002",
+        "ten_vt": "Keo dán ( Chai)",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "NX002",
+        "ten_vt": "Nút xả nước nhựa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "ON027",
+        "ten_vt": "Ống nhựa UPVC phi 90",
+        "dvt": "cay"
+    },
+    {
+        "ma_vt": "SI006",
+        "ten_vt": "Sin cao su D20",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TC009",
+        "ten_vt": "T.cong rút PVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MA007",
+        "ten_vt": "Tụ điện",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "ON021",
+        "ten_vt": "Ống 60",
+        "dvt": "met"
+    },
+    {
+        "ma_vt": "CT001",
+        "ten_vt": "Công tắc",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CU005",
+        "ten_vt": "Cút nhựa U-PVC",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "NB004",
+        "ten_vt": "Nối bọc IPC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VA018",
+        "ten_vt": "Van UPVC",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KT003",
+        "ten_vt": "Khẩu trang",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "GN002",
+        "ten_vt": "Giấy nhám",
+        "dvt": "to"
+    },
+    {
+        "ma_vt": "DI012",
+        "ten_vt": "Diode cầu",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LO005",
+        "ten_vt": "Lơi 114 M",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MC003",
+        "ten_vt": "Mi ca",
+        "dvt": "tam"
+    },
+    {
+        "ma_vt": "RN004",
+        "ten_vt": "RN 60",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "RN005",
+        "ten_vt": "RN 42",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TI002",
+        "ten_vt": "Tấm inox (Tấm)",
+        "dvt": "tấm"
+    },
+    {
+        "ma_vt": "DB004",
+        "ten_vt": "Đầu bịt nhựa U-PVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MK008",
+        "ten_vt": "Mũi khoan sắt",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "T001",
+        "ten_vt": "T",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DD001",
+        "ten_vt": "Dây điện",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "BR002",
+        "ten_vt": "Bít ren",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "N9001",
+        "ten_vt": "Nối 90 D",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "NC002",
+        "ten_vt": "Nắp chụp",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BL003",
+        "ten_vt": "Bu long ( con)",
+        "dvt": "con"
+    },
+    {
+        "ma_vt": "DB003",
+        "ten_vt": "Dầu bôi trơn",
+        "dvt": "chai"
+    },
+    {
+        "ma_vt": "BL012",
+        "ten_vt": "Bulong inox",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "KE015",
+        "ten_vt": "Keo Epoxy 2 TON 56.7G",
+        "dvt": "vi"
+    },
+    {
+        "ma_vt": "ON020",
+        "ten_vt": "Ống 114",
+        "dvt": "mét"
+    },
+    {
+        "ma_vt": "CC001",
+        "ten_vt": "Chén cước",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "GC006",
+        "ten_vt": "Gioăng cao su chịu dầu",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "LT001",
+        "ten_vt": "Lưới thép không gỉ",
+        "dvt": "tam"
+    },
+    {
+        "ma_vt": "BV003",
+        "ten_vt": "Điốt",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "RX001",
+        "ten_vt": "Ráp xếp",
+        "dvt": "vien"
+    },
+    {
+        "ma_vt": "BT007",
+        "ten_vt": "Biến thế",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "CD003",
+        "ten_vt": "Miếng kính hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TU005",
+        "ten_vt": "Túi đồ nghề",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TV004",
+        "ten_vt": "Thép v",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "MN006",
+        "ten_vt": "Màng Nhựa PVC",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "AP003",
+        "ten_vt": "Aptomat",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TK006",
+        "ten_vt": "Tắt kê nhựa 6 mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CH001",
+        "ten_vt": "Co hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VC009",
+        "ten_vt": "Van cầu PVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "OV001",
+        "ten_vt": "Ốc vít",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "CO004",
+        "ten_vt": "Co PVC",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "PB003",
+        "ten_vt": "Phe bung bạc đạn",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "LD006",
+        "ten_vt": "Long đền nhún",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BI003",
+        "ten_vt": "Bít",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DD014",
+        "ten_vt": "Dây điện VCMD",
+        "dvt": "met"
+    },
+    {
+        "ma_vt": "DT006",
+        "ten_vt": "Điện trở",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "LV001",
+        "ten_vt": "Lavet",
+        "dvt": "con"
+    },
+    {
+        "ma_vt": "CV001",
+        "ten_vt": "CV ( Các loại )",
+        "dvt": "met"
+    },
+    {
+        "ma_vt": "PC001",
+        "ten_vt": "Phe cốt",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "QH002",
+        "ten_vt": "Que hàn",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "LD002",
+        "ten_vt": "Lưỡi dao",
+        "dvt": "chiec"
+    },
+    {
+        "ma_vt": "TT002",
+        "ten_vt": "Thép tấm",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TH007",
+        "ten_vt": "Then",
+        "dvt": "con"
+    },
+    {
+        "ma_vt": "VI002",
+        "ten_vt": "Vít",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KH005",
+        "ten_vt": "Kính hàn",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "KE017",
+        "ten_vt": "Keo AB",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "LX001",
+        "ten_vt": "Lò xo",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "OD004",
+        "ten_vt": "Ống đồng",
+        "dvt": "met"
+    },
+    {
+        "ma_vt": "ON012",
+        "ten_vt": "Ống nhựa U-PVC",
+        "dvt": "cay"
+    },
+    {
+        "ma_vt": "ONG013",
+        "ten_vt": "Ống 90",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "OI001",
+        "ten_vt": "ống Ionx",
+        "dvt": "cay"
+    },
+    {
+        "ma_vt": "LC003",
+        "ten_vt": "Lưỡi cưa ( cái )",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "DM003",
+        "ten_vt": "Dung môi",
+        "dvt": "lít"
+    },
+    {
+        "ma_vt": "LL006",
+        "ten_vt": "Lưu lượng kế LZS-50",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "OD012",
+        "ten_vt": "Ống đo mực nước",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "MK007",
+        "ten_vt": "Miếng kính hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "PC005",
+        "ten_vt": "Phim cách điện 1mm*1m*2m",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "PK002",
+        "ten_vt": "Phụ kiện đường ống",
+        "dvt": "bo"
+    },
+    {
+        "ma_vt": "PK006",
+        "ten_vt": "Phụ kiện kết nối cho van bằng dạng rắc co",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "PT002",
+        "ten_vt": "Phe trục",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "PT004",
+        "ten_vt": "Phụ tùng lọc nước, lưu lượng kế",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "QT002",
+        "ten_vt": "Quạt treo",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "RB001",
+        "ten_vt": "Ruy băng",
+        "dvt": "cuộn"
+    },
+    {
+        "ma_vt": "RC006",
+        "ten_vt": "Rắc co nhựa U-PVC",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "RI001",
+        "ten_vt": "Rive",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "RL006",
+        "ten_vt": "Rơ le đề",
+        "dvt": "chiếc"
+    },
+    {
+        "ma_vt": "RU001",
+        "ten_vt": "Rút PVC",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "RV003",
+        "ten_vt": "Rive 3mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "RV005",
+        "ten_vt": "Rive 5mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "RX001",
+        "ten_vt": "Ráp xếp",
+        "dvt": "vien"
+    },
+    {
+        "ma_vt": "SA001",
+        "ten_vt": "Sắt",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "SI006",
+        "ten_vt": "Sin cao su D20",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "SK003",
+        "ten_vt": "Súng khò nhiệt",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "T001",
+        "ten_vt": "T",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TB003",
+        "ten_vt": "Then bằng",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TB012",
+        "ten_vt": "Thiết bị trộn tĩnh PVC DN50",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TB013",
+        "ten_vt": "Then bằng B10xH8xL70mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TB014",
+        "ten_vt": "Then bằng B12xH8xL80mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TB015",
+        "ten_vt": "Thiết bị trộn tĩnh UPVC",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "TB016",
+        "ten_vt": "Thiết bị trộn tĩnh SS304",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "TB017",
+        "ten_vt": "Thiết bị định lượng polymer",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TC009",
+        "ten_vt": "T.cong rút PVC",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TC010",
+        "ten_vt": "Tấm cao su",
+        "dvt": "mét"
+    },
+    {
+        "ma_vt": "TC011",
+        "ten_vt": "Thanh chống đa năng",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "TD005",
+        "ten_vt": "Thước dây",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TD006",
+        "ten_vt": "Tụ điện",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TD007",
+        "ten_vt": "Tủ điện",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TD013",
+        "ten_vt": "Tủ điện điều khiển KTSS304",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TD017",
+        "ten_vt": "Thanh đỡ cách điện",
+        "dvt": "thanh"
+    },
+    {
+        "ma_vt": "TE001",
+        "ten_vt": "Tê",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TH007",
+        "ten_vt": "Then",
+        "dvt": "con"
+    },
+    {
+        "ma_vt": "TH010",
+        "ten_vt": "Thanh inox đặc d12",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "TH017",
+        "ten_vt": "Thùng 50kg",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TH019",
+        "ten_vt": "Thép hộp vuông",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "TH020",
+        "ten_vt": "Thép la",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "TH021",
+        "ten_vt": "Thép hộp",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TI007",
+        "ten_vt": "Tấm inox",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TK006",
+        "ten_vt": "Tắt kê nhựa 6 mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TK007",
+        "ten_vt": "Tắt kê nhựa 8mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TK008",
+        "ten_vt": "Tắt kê nhựa 10mm",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TN004",
+        "ten_vt": "Thùng nhựa",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TN006",
+        "ten_vt": "Nhôm thanh",
+        "dvt": "cay"
+    },
+    {
+        "ma_vt": "TN008",
+        "ten_vt": "Tuốc nơ vít bake",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TN010",
+        "ten_vt": "Tấm nhựa",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TP021",
+        "ten_vt": "Tuýp pha mattit ATM vàng 3.5kg",
+        "dvt": "hộp"
+    },
+    {
+        "ma_vt": "TR004",
+        "ten_vt": "Thùng rỗng chứa hóa chất 200lit model: CEN200B-M118N",
+        "dvt": "bo"
+    },
+    {
+        "ma_vt": "TR005",
+        "ten_vt": "Thùng rỗng chứa hóa chất 500lit model: CEN500B-M127N",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "TR006",
+        "ten_vt": "Thùng rỗng chứa hóa chất 100lit model: CEN100B-M5X6N",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TR007",
+        "ten_vt": "Thùng rỗng chứa hóa chất 50 lít",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "TR009",
+        "ten_vt": "Thùng rỗng chứa hóa chất 1000lit model: CEN1K0A-M141N",
+        "dvt": "bo"
+    },
+    {
+        "ma_vt": "TR010",
+        "ten_vt": "Thanh ray nhôm",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "TR012",
+        "ten_vt": "T ren trong thau PVC-U",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TR013",
+        "ten_vt": "T rút PVC-U",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TR015",
+        "ten_vt": "TARO tay",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TT008",
+        "ten_vt": "Trộn tĩnh",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TT011",
+        "ten_vt": "Tỷ trọng kế",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TU005",
+        "ten_vt": "Túi đồ nghề",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TV003",
+        "ten_vt": "Thép vuông",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "TV006",
+        "ten_vt": "Túi vải",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "TV008",
+        "ten_vt": "Thép V",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "TZ002",
+        "ten_vt": "Túi zip",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VA025",
+        "ten_vt": "Vải Amiang",
+        "dvt": "mét"
+    },
+    {
+        "ma_vt": "VC006",
+        "ten_vt": "Van cửa",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VD002",
+        "ten_vt": "Vòng đệm",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VI002",
+        "ten_vt": "Vít",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "VL003",
+        "ten_vt": "Vải lau dầu T",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "VM002",
+        "ten_vt": "Vòng miệng",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VT005",
+        "ten_vt": "Vỏ tủ 2 lớp cửa",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "VT008",
+        "ten_vt": "Vải tráng phủ nhựa PVC",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "XD001",
+        "ten_vt": "Xe đẩy",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "XD002",
+        "ten_vt": "Xe đẩy hàng bằng tay 4 bánh",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "XT002",
+        "ten_vt": "Xúc tác",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "BC015",
+        "ten_vt": "Bánh cước để đánh bóng kim loại",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "BH003",
+        "ten_vt": "Béc hàn",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "OD015",
+        "ten_vt": "Ống đong",
+        "dvt": "cai"
+    },
+    {
+        "ma_vt": "OM002",
+        "ten_vt": "Ống mềm PVC",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "VTĐ",
+        "ten_vt": "Vỏ tủ điện",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "HYT",
+        "ten_vt": "Cầu đấu HYT",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MMR",
+        "ten_vt": "Dao móc ren",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MML",
+        "ten_vt": "Dao móc lỗ",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK",
+        "ten_vt": "Mũi khoan nachi D8.5",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTC",
+        "ten_vt": "Dò tâm cơ",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "EPOXY",
+        "ten_vt": "Keo Epoxy Japan (AB cứng)",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "MIMV",
+        "ten_vt": "Ruy băng in mã vạch resin",
+        "dvt": "Cuộn"
+    },
+    {
+        "ma_vt": "RO",
+        "ten_vt": "Lõi lọc nước thẩm thấu ngược RO, hiệu Vontron,model: ULP21- 4040T",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DĐV",
+        "ten_vt": "Dây đai vải",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "GCĐ",
+        "ten_vt": "Giấy cách điện",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "CSCR",
+        "ten_vt": "Cao su chống rung hình trụ",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "GCKIN",
+        "ten_vt": "Gia công khung INOX",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LZB-32S-288",
+        "ten_vt": "Dụng cụ đo lưu lượng LZB-32S-288",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BGT",
+        "ten_vt": "Bộ giảm tốc Transtecno",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "RL",
+        "ten_vt": "Rơ le thời gian",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐRL",
+        "ten_vt": "Đế rơ le",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "YE2-100L",
+        "ten_vt": "Động cơ điện 3KW YE2-100L2-4 +Hộp giảm tốc",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "NG",
+        "ten_vt": "Nối giảm PVC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TP",
+        "ten_vt": "Tuýp pha mattit",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "SHL2-15",
+        "ten_vt": "Máy bơm nước Showfou SHL2-15",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LXX",
+        "ten_vt": "Lò xo xoắn",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CR18",
+        "ten_vt": "Cảm biến tiệm cận CR18-8AO",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VL",
+        "ten_vt": "Vải lau",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "IA",
+        "ten_vt": "In ấn quảng cáo",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "VOLT",
+        "ten_vt": "Đồng hồ volt kỹ thuật số",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PCĐ",
+        "ten_vt": "Phim cách điện 6021 - 0.25 mm x 1 m",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "CAN1",
+        "ten_vt": "Can nhựa 1 lit",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CAN2",
+        "ten_vt": "Can nhựa 2 lit",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CAN20",
+        "ten_vt": "Can nhựa 20 lit",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐNOM",
+        "ten_vt": "Đầu nối ống mềm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "XT",
+        "ten_vt": "Xúc tác",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "KTN",
+        "ten_vt": "Keo tản nhiệt",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "VBX",
+        "ten_vt": "Vải bố xanh",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "VAIPVC",
+        "ten_vt": "vải tráng phủ nhựa PVC",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "DC",
+        "ten_vt": "in Decal",
+        "dvt": "Tấm"
+    },
+    {
+        "ma_vt": "RR18",
+        "ten_vt": "Đầu bơm RR18.16C",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BĐC",
+        "ten_vt": "Bơm đẩy cao 350W",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "IMC",
+        "ten_vt": "Mica mạc máy",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RV004",
+        "ten_vt": "Rive 4mm x12 (1b= 460c)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TT50",
+        "ten_vt": "Trộn tĩnh H50",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "XD",
+        "ten_vt": "Xe đẩy XTB 100DG",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐOT",
+        "ten_vt": "Đồng ống tròn rỗng",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "MV",
+        "ten_vt": "Mũi vít",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DMM",
+        "ten_vt": "Dung môi mực in",
+        "dvt": "Lít"
+    },
+    {
+        "ma_vt": "DPD10",
+        "ten_vt": "Dao phay D10",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BTQ",
+        "ten_vt": "Bơm quay tay bằng nhựa PP",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "OTL10",
+        "ten_vt": "Ống cao su thủy lực-1m",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "OTL11",
+        "ten_vt": "Ống cao su thủy lực-1.1m",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "OTL12",
+        "ten_vt": "Ống cao su thủy lực-1.2m",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "KO27",
+        "ten_vt": "Kẹp ống đơn loại nhẹ OD26.9",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BN44",
+        "ten_vt": "Bơm nước MT-44",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "ODONG",
+        "ten_vt": "Ống đồng (36m= 33.04-> 0.92kg\/ 1 m)",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "CHDD",
+        "ten_vt": "Chì Hàn Dạng Dây",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "MK52",
+        "ten_vt": "Mũi khoan L500 5.2",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK140",
+        "ten_vt": "Mũi khoan L500 14.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BHMIG",
+        "ten_vt": "Béc hàn MIG K980C24",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TDST",
+        "ten_vt": "Thước dây chia vạch 2 mặt SATA 5m\/16Ft*19mm 91322B",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DHMAG",
+        "ten_vt": "Dây hàn mag Gemini 70S6 D0.8 15kg\/cuộn RL250",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "DHKF",
+        "ten_vt": "Dây hàn lõi thuốc KF-71T D1.2 15kg\/cuộn",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "QHSA",
+        "ten_vt": "Que hàn sắt KT421 D3.2 20kg\/thùng",
+        "dvt": "kg"
+    },
+    {
+        "ma_vt": "THCM",
+        "ten_vt": "Thuốc hàn CM185 25kg\/bao",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "DT25",
+        "ten_vt": "Đồng thau dạng thanh 2.5mm",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "DT40",
+        "ten_vt": "Đồng thau dạng thanh 4.0mm",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "MKCR",
+        "ten_vt": "Máy khoan xung lực CROWN CT10065",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MMG",
+        "ten_vt": "Máy mài góc CROWN CT13288",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OTLD",
+        "ten_vt": "Ống thép luồn dây OMB34 D21mm (Ống mềm bọc PVC 3\/4\" CVL)",
+        "dvt": "m"
+    },
+    {
+        "ma_vt": "TDCD",
+        "ten_vt": "Thanh đỡ cách điện BSD1\/310\/406\/BG\/X",
+        "dvt": "Thanh"
+    },
+    {
+        "ma_vt": "CN30",
+        "ten_vt": "Co nhiệt chống cháy HSFR phi 30 màu đen",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "KEO567",
+        "ten_vt": "Keo AB Quick Epoxy ALTECO 56.7g",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "VTĐ300",
+        "ten_vt": "Vỏ tủ điện (Hộp rỗng bằng nhựa Boxco IP67, BC-AGQ-304015G, 300x400x150mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VTĐ400",
+        "ten_vt": "Vỏ tủ điện (Hộp rỗng bằng nhựa Boxco IP67, BC-AGQ-405016G, 400x500x160mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "QT1626",
+        "ten_vt": "Quạt treo Senki TC1626",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "QT1886",
+        "ten_vt": "Quạt treo Senko TC1886",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BIT49",
+        "ten_vt": "Bít 49",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BIT60",
+        "ten_vt": "Bít 60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LOI114M",
+        "ten_vt": "Lơi 114 M",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "HRDC",
+        "ten_vt": "\"Hộp rỗng bằng nhựa, đựng dụng cụ sữa",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "LS900202;20-LS900221). Hiệu LS+\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "O114",
+        "ten_vt": "Ống 114x 3.1x4m",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "RN60",
+        "ten_vt": "Ren Ngoài (RN 60)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RT42",
+        "ten_vt": "Ren Trong ((RT 42)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "T49",
+        "ten_vt": "Tê (T 49)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MCG1229",
+        "ten_vt": "Máy cắt góc kim loại EG-1229",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "MK2601",
+        "ten_vt": "Máy khoan EG - 2601\/SRE",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "MK35",
+        "ten_vt": "Mũi khoan sắt inox HSS-G M2 3.5mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK30",
+        "ten_vt": "Mũi khoan sắt inox HSS-G M2 3mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK42",
+        "ten_vt": "Mũi khoan sắt inox HSS-G M2 4.2mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK40",
+        "ten_vt": "Mũi khoan sắt inox HSS-G M2 4mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK50",
+        "ten_vt": "Mũi khoan săt inox HSS-G M2 5mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK60",
+        "ten_vt": "Mũi khoan sắt inox HSS-G M2 6mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MK80",
+        "ten_vt": "Mũi khoan sắt inox HSS-G M2 8mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CANA200",
+        "ten_vt": "Chất đánh bóng cana 200G",
+        "dvt": "Tá"
+    },
+    {
+        "ma_vt": "CCBS15",
+        "ten_vt": "\"Chén cước bằng sắt dùng để đánh bóng",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "ngũ kim, đường kính 16mm. Không hiệu\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BDLA010",
+        "ten_vt": "Bơm định lượng CNPB0704PVT209A010",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐBND16",
+        "ten_vt": "ĐÈN BÁO ND16.22D\/2.220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DĐVCM05",
+        "ten_vt": "DÂY ĐIỆN VCM 0.5",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "DĐVCM075",
+        "ten_vt": "DÂY ĐIỆN VCM 0.75",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "DĐCV25",
+        "ten_vt": "DÂY ĐIỆN CV2.5-750V",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "DĐCV15",
+        "ten_vt": "DÂY ĐIỆN CV1.5-750V",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "DĐ2X25",
+        "ten_vt": "DÂY ĐIỆN 2X2.5",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "TR100",
+        "ten_vt": "\"Thùng rỗng chứa hóa chất 100 lít",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Model: CEN100B – M5x6N\"",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "TCĐN",
+        "dvt": "\"THANH CHỐNG ĐA NĂNG 41X21X2.0"
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "CÓ LỖ\"",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "OTRG",
+        "ten_vt": "ỐNG THÉP RUỘT GÀ LUỒN DÂY ĐIỆN MỀM BỌC NHỰA PVC 1\/2\" (D16)",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "OTS4",
+        "ten_vt": "Ống nhựa cứng trong suốt UPVC SCH.40 dài 3m phi 4\"",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "OTS1",
+        "ten_vt": "Ống nhựa cứng trong suốt UPVC SCH.40 dài 3m phi 1\"",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "OTS12",
+        "ten_vt": "Ống nhựa cứng trong suốt UPVC SCH.40 dài 3m phi 1-1\/2'",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "LC27",
+        "ten_vt": "Lưỡi cưa KL dùng cho máy cưa GCKL-27",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TINOX2",
+        "ten_vt": "Tấm inox 304 1000 x 2400 x 2mm",
+        "dvt": "Tấm"
+    },
+    {
+        "ma_vt": "VDMB3",
+        "ten_vt": "Vòng đệm cho mặt bích 3\" Dn80 (d90), vật liệu EPDM mã FG1-030",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "VDMB4",
+        "ten_vt": "Vòng đệm cho mặt bích 4\" DN100 (d110), vật liệu EPDM mã FG1-040",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "VDMB5",
+        "ten_vt": "Vòng đệm bằng cao su EPDM, dùng cho mặt bích, cỡ 5inh chuẩn ANSI mã FG1-050",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "BRN3",
+        "ten_vt": "\"Bích rời nhựa U-PVC 3\"\" DN80, chuẩn ANSI mã",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "SH854-030\"",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "BRN4",
+        "ten_vt": "Bích rời nhựa U-PVC 4\" DN100, chuẩn SCH80 mã SH854-040",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "BRN5",
+        "ten_vt": "Bích rời nhựa U-PVC 5\" DN125, chuẩn SCH80 mã SH854-050 chiếc 2,00 459.000 918.00",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "ONUPVC12",
+        "ten_vt": "Ống nhựa U-PVC, chuẩn SCH80, cỡ 1\/2\" DN15, dài 5.8m\/cây mã SH800-005",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "CUPVC12",
+        "ten_vt": "cút 90 độ nhựa U-PVC 1\/2' DN15 (phụ kiện nối ống PVC) chuẩn SCH80 mã SH806-005",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "TUPVC12",
+        "ten_vt": "Tê nhựa U-PVC 1\/2\" DN15 (phụ kiện nối ống PVC), chuẩn SCH80 mã SH801-005",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "ONUPVC34",
+        "ten_vt": "Ống nhựa U-PVC, chuẩn SCH80, cỡ 3\/4\" DN20, dài 5.8m\/cây mã SH800-007",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "CUPVC34",
+        "ten_vt": "cút 90 độ nhựa U-PVC 3\/4\" DN20 (phụ kiện nối ống PVC) chuẩn SCH80 mã SH806-007",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "TUPVC34",
+        "ten_vt": "Tê nhựa U-PVC 3\/4\" DN20 (phụ kiện nối ống PVC), chuẩn SCH80 mã SH801-007",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "H80F2",
+        "ten_vt": "Bộ trộn tĩnh UPVC (H80F2)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "H100F2",
+        "ten_vt": "Bộ trộn tĩnh UPVC (H100F2)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "H125F2",
+        "ten_vt": "Bộ trộn tĩnh UPVC (H125F2)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "MD16",
+        "ten_vt": "Mảnh dao TCMT 16T308HQ- CA5525",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MD32",
+        "ten_vt": "Mảnh dao DCMT3251HQ CA5525",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MD1215",
+        "ten_vt": "Mảnh dao TGF32R200-010 PR1115",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "SATV75",
+        "ten_vt": "Sắt V75x75x6x6m",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "OIN60",
+        "ten_vt": "Ống inox D60x4mm ( 6m )",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "VIN50",
+        "ten_vt": "Vuông inox 50x2mmx6000",
+        "dvt": "cây"
+    },
+    {
+        "ma_vt": "CRI60",
+        "ten_vt": "Cà rá inox D60\/34",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CDI60",
+        "ten_vt": "Co điếu inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CHI60",
+        "ten_vt": "Co hàn inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CRI60",
+        "ten_vt": "Co ren inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KI60",
+        "ten_vt": "Kép inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LYI60",
+        "ten_vt": "Lọc y inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MSI60",
+        "ten_vt": "Măng sông inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBI60",
+        "ten_vt": "Mặt bích inox Jis10K D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NI60",
+        "ten_vt": "Nắp inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OIC60",
+        "ten_vt": "Ống 1 tấc inox chuột D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RCI60",
+        "ten_vt": "Rắc co inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TRI60",
+        "ten_vt": "Tê ren inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KNI60",
+        "ten_vt": "Khốp nối nhanh inox D60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CHI65",
+        "ten_vt": "Cút hàn inox D76",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RCH42",
+        "ten_vt": "Rắc co hàn D42",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TARO",
+        "ten_vt": "Taro tay SKC M6x1, 3 cái\/ bộ",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "RLK",
+        "ten_vt": "Rơ le kiếng RXM4LB2P7",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BIT27",
+        "ten_vt": "Bít 27",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BIT34",
+        "ten_vt": "Bít 34",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BIT42",
+        "ten_vt": "Bít 42",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CORT",
+        "ten_vt": "Co RT 20 x 1\/2\" PPR",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RN42",
+        "ten_vt": "Ren Ngoài (RN 42)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "N114D",
+        "ten_vt": "Nối 114 D",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "N90D",
+        "ten_vt": "Nối 90D",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "SKN",
+        "ten_vt": "\"Súng khò nhiệt sử dụng cầm tay. Không",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "hiệu\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VM10",
+        "ten_vt": "\"Vòng miệng (10-32)bộ 14 cây bằng sắt",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "dùng để mở ốc vít. Hiệu YETT\"",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "VM8",
+        "ten_vt": "\"Vòng miệng (8-24)bộ 14 cây bằng sắt",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "dùng để mở ốc vít. Hiệu YETT\"",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "DPU",
+        "ten_vt": "\"Dây hơi PU dẫn khí bằng nhựa mềm",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Không hiệu\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OKAT",
+        "ten_vt": "\"Ổ khóa an toàn (Còng 38mm,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "RED, hàng mới 100%\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TAG",
+        "ten_vt": "\"Thẻ tag cấm vận hành Do Not",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Code: LT02, hàng mới 100%\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CRG",
+        "ten_vt": "Cà rá giảm ren trong nhựa UPVC phi 3\/4\"x1\/2\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VAN12",
+        "ten_vt": "Van nhựa UpVc, loại bi TUBV-EPDM, phi 1\/2 in",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VAND",
+        "ten_vt": "\"Van điện (Van nhựa UpVc, loại bi TUBV-EPDM, phi 1 in + Phụ",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "đóng mở cho van bằng điện T15, 220V\"",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "VAN34",
+        "ten_vt": "\"Van nhựa UpVc, loại 1 chiều TUBCV-EPDM, phi 3\/4",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "in\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NOIV12",
+        "ten_vt": "Phụ kiện kết nối cho van bằng dạng rắc co, phi 1\/2 in",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NOIV34",
+        "ten_vt": "Phụ kiện kết nối cho van bằng dạng rắc co, phi 3\/4 in",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DGDC",
+        "ten_vt": "Đầu giữ dây cáp PG13.5",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NL45",
+        "ten_vt": "Nẹp lỗ 45 x 65",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "NL25",
+        "ten_vt": "Nẹp lỗ 25 x 25",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "CD3N",
+        "ten_vt": "Cầu đấu UK3N",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CSSFC",
+        "ten_vt": "Chặn sắt C45FC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NC3030",
+        "ten_vt": "\"Lưỡi cắt - MGMN200G",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "(NC3030)\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "C1139205",
+        "ten_vt": "Mũi vát mép - C1139205",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MK500",
+        "ten_vt": "Mũi khoan NACHI List 500 (D10.4) (Mũi khoan L500 10.4)",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TARO10",
+        "ten_vt": "Mũi Taro Guhring M10x1.50 R-GER (Taro 5553-10)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "TĐN250",
+        "dvt": "\"TỦ ĐIỆN NHỰA CHỐNG THẤM BOXCO ABS NẮP"
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "160 mm\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐBOM34",
+        "ten_vt": "Đầu bịt ống mềm 3\/4\" CVL",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐNOM34",
+        "ten_vt": "Đầu nối ống mềm 3\/4\" kín nước",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CN60X",
+        "ten_vt": "Co nhiệt chống cháy HSFR phi 60 màu xanh",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "CN60V",
+        "ten_vt": "Co nhiệt chống cháy HSFR phi 60 màu vàng",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "BIC1000",
+        "ten_vt": "Bồn chứa hóa chất (Model : BIC1000)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CKMH",
+        "ten_vt": "Chụp khí mỏ hàn (U4167G01)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐLD080",
+        "ten_vt": "Đệm luồn dây (D80) - Đệm luồn dây lỗ Ovan T2xD80xL240mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VANFORT",
+        "ten_vt": "Van an toàn Fort Valve -UK",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "SBT08",
+        "ten_vt": "Sơn BT trắng 0.8Kg",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "SBV08",
+        "ten_vt": "Sơn BT vert - 0.8Kg",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "VMTR",
+        "ten_vt": "Van kiểm tra (Van một chiều- Milton roy)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "HTHC",
+        "ten_vt": "Hệ thống châm hóa chất",
+        "dvt": "Hệ"
+    },
+    {
+        "ma_vt": "KNF50",
+        "ten_vt": "Khớp nối nhanh inox 304 kiểu F DN50",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KNDC50",
+        "ten_vt": "Khớp nối nhanh inox 304 kiểu DC DN50",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DAS100",
+        "ten_vt": "Dụng cụ đo áp suất P254 100A 0-25bar",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DI3516",
+        "ten_vt": "Đi-ốt SKBPC3516",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KDB",
+        "ten_vt": "Kiểm định Bồn SITC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "H40S2",
+        "ten_vt": "Thiết bị trộn tĩnh upvc (H40S2)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "H65",
+        "ten_vt": "Thiết bị trộn tĩnh Upvc (H65)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "H25",
+        "ten_vt": "Thiết bị trộn tĩnh Upvc (H25)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "KEO711",
+        "ten_vt": "Keo dán ống nhựa PVC hiệu WELD-ON, loại đóng hộp 1 Pint 473ml, hãng IPS mã 711PT GRY",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "F005",
+        "ten_vt": "Foot valve PVC-U\/EPDM, đầu nối socket, chuẩn ANSI, 1\/2-inch DN15 mã KFVS-111-005",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "CT005",
+        "ten_vt": "Chữ thập nhựa U-PVC 1\/2\" DN15, chuẩn SCH80 mã SH820-005",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "CUPVC13",
+        "ten_vt": "Cút 45 độ nhựa U-PVC 1\/2' DN15(phụ kiện nối ống PVC), chuẩn SCH80 mã SH817-005",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "HO003",
+        "ten_vt": "Hộp inox tt 304 40 x 1.5 x 6000",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "THV075",
+        "ten_vt": "Thép V75",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "THV050",
+        "ten_vt": "Thép hộp vuông 50",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "THL040",
+        "ten_vt": "Thép la 40 x 3.0",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "THL050",
+        "ten_vt": "thép la 50 x 4",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "TINO015",
+        "ten_vt": "tấm inox 304 1.5 x 1250 x 750",
+        "dvt": "Tấm"
+    },
+    {
+        "ma_vt": "DM002",
+        "ten_vt": "Đá mài inox Ct 100.6.16",
+        "dvt": "Viên"
+    },
+    {
+        "ma_vt": "MP001",
+        "ten_vt": "\"Máy phun rửa áp lực cao EN6708, hiệu",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "ERGEN\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KH500",
+        "ten_vt": "Kẹp hàn 500A . Không hiệu",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MN001",
+        "ten_vt": "\"Máy nén khí lắp trên khung có bánh xe",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "3HP(2250W),50L\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MV001",
+        "ten_vt": "\"Máy vặn vít cầm tay hoạt động bằng pin",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "LS1006\/20V\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KH636",
+        "ten_vt": "Khóa 01636 - 3 chìa",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐB16X",
+        "ten_vt": "Đèn báo pha vòm D16mm 220V Xanh (Đèn báo (PL 8001))",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CN60D",
+        "ten_vt": "Co nhiệt chống cháy HSFR phi 60 màu đỏ",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "CN60",
+        "ten_vt": "Co nhiệt chống cháy HSFR phi 60 màu đen",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "BĐAM",
+        "ten_vt": "Bộ kiểm tra độ ăn mòn",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "TNPVC",
+        "ten_vt": "Tấm nhựa uPVC (9.5kg\/ tấm)",
+        "dvt": "Tấm"
+    },
+    {
+        "ma_vt": "K2T567",
+        "ten_vt": "Keo Epoxy 2 Ton 56.7g",
+        "dvt": "Vỉ"
+    },
+    {
+        "ma_vt": "MSN001",
+        "ten_vt": "Măng sông nhựa U-PVC 1\/2\" DN 15 (phụ kiện nối ống PVC), chuẩn SCH80 mã SH829-005",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "DIK001",
+        "ten_vt": "Đi-ốt KBPC3510 35A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "GDT001",
+        "ten_vt": "Giấy cách điện trắng (Phim sữa 2.5dem- 1cuon 1m= 106.2kg)",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "GDD001",
+        "ten_vt": "Giấy cách điện đỏ (Phim cách điện 1 mm x 1 m x 2 m) 2.66kg\/ tấm",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "VDT001",
+        "ten_vt": "\"Vòng đệm thép vênh sóng",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "D118xT0.6xDN108mm\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DPT001",
+        "ten_vt": "Dao phay CESM40400A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DPT002",
+        "ten_vt": "Dao phay CES40600A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKT001",
+        "ten_vt": "Mũi khoan trụ nachi D6.8",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DPP001",
+        "ten_vt": "Dao phay phá thô CERR40800A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MTX001",
+        "ten_vt": "Mũi taro xoắn  SP P2 M 4 X 0.7 (SPQ4.0I)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MTX002",
+        "ten_vt": "Mũi taro xoắn  SP P2 M 5 X 0.8 (SPQ5.0K)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MTX003",
+        "ten_vt": "Mũi taro xoắn  SP P2 M 6 X 1 (SPQ6.0M)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MTX004",
+        "ten_vt": "Mũi taro xoắn  SP P2 M 8 X 1.25  (SPQ8.0N)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BKD002",
+        "ten_vt": "Đầu BT40-ER32",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BKD001",
+        "ten_vt": "ĐẦU KẸP BT50-ER16,20,32,C32 , hàng mới 100%",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CER001",
+        "ten_vt": "Collet: ER kẹp 5-6; 9-10; 15-16; 19-20",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CDT001",
+        "ten_vt": "Cán dao tiện ngoài MVJNR2525M16",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TDI001",
+        "ten_vt": "Tán dù inox M8",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTG001",
+        "ten_vt": "Dao tiện thép gió 8x200",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTG002",
+        "ten_vt": "Dao thép gió 3x16x200",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DPN001",
+        "ten_vt": "Dao phay ngón ø25",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DPN002",
+        "ten_vt": "Dao phay ngón ø16",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DPN003",
+        "ten_vt": "Dao phay ngón CES40600A-6x15x60",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LGM001",
+        "ten_vt": "Lục giác M8 x 25 mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKT003",
+        "ten_vt": "Khoan tâm 8mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKN002",
+        "ten_vt": "Mũi khoan nachi ø14",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKN003",
+        "ten_vt": "Mũi khoan nachi ø10",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKN004",
+        "ten_vt": "Mũi khoan nachi ø5",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DMT001",
+        "ten_vt": "Đá mài máy 38A 200x20x32 (Đá mài thô lỗ ø32x đường kính ngoài 200x dày20",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DMT002",
+        "ten_vt": "Đá mài hợp kim 200x20x32 (Đá mài tinh lỗ ø32x đường kính ngoài 200x dày20",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LCV001",
+        "ten_vt": "Lưỡi cưa KL dùng cho máy cưa GCKL-27(Lưỡi cưa vòng loại thường  cưa sắt CT3 4115-27-4\/6)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BTV001",
+        "ten_vt": "Bao tay vải",
+        "dvt": "Đôi"
+    },
+    {
+        "ma_vt": "SCR001",
+        "ten_vt": "Sơn chống rỉ Xám TV 17.5lít",
+        "dvt": "Thùng"
+    },
+    {
+        "ma_vt": "SCR002",
+        "ten_vt": "Sơn chống rỉ Xám TV 3lít",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "SDG001",
+        "ten_vt": "Sơn dầu Galant 3lít",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "THV001",
+        "ten_vt": "Thép V 63",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "THH001",
+        "ten_vt": "Thép hộp 40x80x3mm ( 6m )",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "THV002",
+        "ten_vt": "Thép vuông 50x3mm ( 6m )",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "NDR001",
+        "ten_vt": "Nối 2 đầu ren D60 x L=100mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MSO001",
+        "ten_vt": "Măng xông 34",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKN005",
+        "ten_vt": "Mũi khoan L500 4.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CDT002",
+        "ten_vt": "Dao tiện, model: APMT1604 , hàng mới 100%",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CDC001",
+        "ten_vt": "\"Cầu dao tép chống",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "giật 2P 40A-BBDE24031CNV\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BTD001",
+        "ten_vt": "\"Bơm tự động công tắc điện",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "tử 400W- NSP400-A\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MGT001",
+        "ten_vt": "Máy giặt Toshiba AVV-DK1000FV (KK)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KUB001",
+        "ten_vt": "Khăn ướt Bobby Care- 9 gói",
+        "dvt": "SP"
+    },
+    {
+        "ma_vt": "DCĐ001",
+        "ten_vt": "Dịch cụ đo độ nhám bề mặt chi tiết cơ khí theo yêu cầu",
+        "dvt": "Mẫu"
+    },
+    {
+        "ma_vt": "RCN001",
+        "ten_vt": "Rắc co nhựa U-PVC\/EPDM 1-1\/2\" DN40 (phụ kiện nối ống PVC), chuẩn SCH80 mã SH897-015",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LLK001",
+        "ten_vt": "Lưu lượng kế LZB-15S-200",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NGN001",
+        "ten_vt": "Nối giảm nhựa UPVC phi 2\"x1-1\/2\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LLK002",
+        "ten_vt": "\"Dụng cụ đo lưu lượng của béc tưới nhỏ giọt 1\/2",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "1 (100-1000) model LZB-15S-280\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LLK004",
+        "ten_vt": "\"Dụng cụ đo lưu lượng của béc tưới nhỏ giọt 1\/2",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "(100-100l\/h) model LZB-15S-280\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LLK005",
+        "ten_vt": "Dụng cụ đo lưu lượng của béc tưới nhỏ giọt 1\/2 (50-500l\/h) model LZB-15S-280",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LLK003",
+        "ten_vt": "\"Dụng cụ đo lưu lượng béc tưới 25-250 L\/h-",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "2 Model LZB-15S-280\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DHM001",
+        "ten_vt": "DÂY HÀN MAG GM70S D0.8 GE RL250 MM",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "QHT001",
+        "ten_vt": "QUE HÀN TIG ER308L LOẠI 1.6MM",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "QHT002",
+        "ten_vt": "QUE HÀN TIG ER308L LOẠI 2.4MM",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "QHS001",
+        "ten_vt": "Que hàn sắt KT421 - D2.5",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "BMV001",
+        "ten_vt": "Bộ mũi vít PH2 15PC Dewalt DWA2PH2MF15",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BMK001",
+        "ten_vt": "Bộ mũi khoan kim loại Titanium DEWALT DT50018",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BMV002",
+        "ten_vt": "Bộ mũi vít đa năng 37 chi tiết Dewalt DW2163",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BMK003",
+        "ten_vt": "Bộ 8 Mũi  khoan (vặn khẩu)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "TKN001",
+        "ten_vt": "Tắc kê nhựa",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "GCI001",
+        "ten_vt": "Gia công inox",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "KMQ001",
+        "ten_vt": "\"kìm mỏ quạ ≤ 10\"\" [070]23:",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Century\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐKV001",
+        "ten_vt": "Đầu khẩu vặn ốc",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OMB001",
+        "ten_vt": "Ống mềm bọc PVC 3\/4\" CVL",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "ĐTO001",
+        "ten_vt": "Điện trở  120Ohn 0.25 5%",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MCA001",
+        "ten_vt": "Móc cẩu M12",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ROC001",
+        "ten_vt": "\"Ron chì (Roan chì graphite lưới inox khoảng cách lỗ",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "5mm T2xL1000xW500mm\"",
+        "dvt": "Tấm"
+    },
+    {
+        "ma_vt": "LCV002",
+        "ten_vt": "Lưỡi cưa KL dùng cho máy cưa GCKL-34 (lưỡi cưa vòng Dài 3505 mm x Rộng 34 mm x Dày 1.1mm x 4\/6 TPI)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BOM001",
+        "ten_vt": "Bơm màng S1FB1ANWABS600",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ADD001",
+        "ten_vt": "Axit đậm đặc H2SO4",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "NSI001",
+        "ten_vt": "Nhựa silicon 2mm 1000 x 10m",
+        "dvt": "M"
+    },
+    {
+        "ma_vt": "BBA001",
+        "ten_vt": "Bộ bạc",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MPL001",
+        "ten_vt": "Mũi phay L6210 9.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MPL002",
+        "ten_vt": "Mũi phay L6210 10.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BON001",
+        "ten_vt": "Bơm nước SV-750T, 1HP,3PH,380V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BON002",
+        "ten_vt": "Bơm nước BAV-150, 1\/5HP,1PH,220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BON003",
+        "ten_vt": "Bơm nước BAV-250, 1\/3HP,1PH,220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BON004",
+        "ten_vt": "Bơm nước SWO-60, 1\/2HP,1PH,220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TST002",
+        "ten_vt": "Thước dây SATA 91336 L7500mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MDK001",
+        "ten_vt": "\"Lưỡi cắt - DCMT11T304HQ",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "(CA525)\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MDS001",
+        "ten_vt": "Lưỡi cắt - DNMG150408- PM4335 (SANDWIT)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NC3030",
+        "ten_vt": "\"Lưỡi cắt - MGMN200G",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "(NC3030)\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "C1139205",
+        "ten_vt": "Mũi vát mép - C1139205",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "MOT001",
+        "ten_vt": "Mô tơ giảm tốc NF05-32-150-20",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "TBD001",
+        "ten_vt": "\"Thiết bị đo lưu lượng nước, không dùng điện, Flow",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Meter LZS-25D\"",
+        "dvt": "cái"
+    },
+    {
+        "ma_vt": "APT001",
+        "ten_vt": "Aptomat MCB NXB-125G 1P 80A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LCA001",
+        "ten_vt": "Lưỡi cắt TGF32R200-010 (PR930)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LĐN001",
+        "ten_vt": "LĐN 98-88 (Phe gài trục D98xT0.5xDN88mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LĐN002",
+        "ten_vt": "LĐN 88-78 (Phe gài trục D88xT0.5xDN78mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PHC001",
+        "ten_vt": "Phe cốt 42-35mm (Phe gài trục D42.1xT1.2xDN35mm)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PHC002",
+        "ten_vt": "Phe cốt 45-38mm (Phe gài trục D45.7xT1.5xDN38.5mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PHC003",
+        "ten_vt": "Phe cốt 51- 43mm (Phe gài trục D51.1xT1.4xDN43.4mm )",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THE001",
+        "ten_vt": "Then 12x8x80mm (Then bằng B12xH8xL80mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MMA001",
+        "ten_vt": "Máy mài thẳng hiêu DCA ASS125B cs 710W",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VTA001",
+        "ten_vt": "\"1010600\/Vỏ tủ\/AE Compact, WHD 600x600x210,Stainless steel",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "304, IP66\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "H15F",
+        "ten_vt": "Bộ Trộn tĩnh (H15F)",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "OD1000",
+        "ten_vt": "Ống đong-1000",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OD500",
+        "ten_vt": "Ống đong UPVC-500",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LĐN003",
+        "ten_vt": "Long đền nhún 108-118 (Vòng đệm thép vênh sóng D118xT0.6xDn 108mm)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OD5000",
+        "ten_vt": "Ống đong 5000ml",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MMA002",
+        "ten_vt": "6\" Máy mài 2 đá BG61502",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "H32S2",
+        "ten_vt": "Trộn tĩnh H32S2",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RLF0001",
+        "ten_vt": "Rơ le báo mức FS-3A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THT001",
+        "ten_vt": "Thước phẳng",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THC001",
+        "ten_vt": "Thước cặp",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TDG001",
+        "ten_vt": "Thước đo góc",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBD001",
+        "ten_vt": "VP-261 Mặt bích đơn nhựa CPVC phi 2-1\/2\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBD002",
+        "ten_vt": "VP-261 Mặt bích đơn nhựa CPVC phi 3''",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BEB001",
+        "ten_vt": "Bơm Ebara MATRIX\/I18-5T\/4 IE3",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RLN001",
+        "ten_vt": "Rơ le nhiệt LRD06",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RLN002",
+        "ten_vt": "Rơ le nhiệt LRD07",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "RLN003",
+        "ten_vt": "Rơ le nhiệt LRD16",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "QHK001",
+        "ten_vt": "Que hàn KOBE RB26 - 4.0",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "GTG001",
+        "ten_vt": "8\" Giũa tam giác AK-3751",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "GTG002",
+        "ten_vt": "8\" Giũa tròn AK-3761",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OD250",
+        "ten_vt": "Ống đong UPVC -250",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "OD2000",
+        "ten_vt": "Ống đong UPVC-2000",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "QHT024",
+        "ten_vt": "QUE HÀN T-308L - 2.4 MM",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "OMC001",
+        "ten_vt": "Ống nhựa Mica Ø 200x2mm",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "TEF001",
+        "ten_vt": "Nhựa Teflon dạng tấm",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "BAC001",
+        "ten_vt": "Biến áp cách ly 880VA 220V\/220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MCI001",
+        "ten_vt": "Mắt châu M10x60 - inox",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "CHI001",
+        "ten_vt": "Chíp tiện VNMG160404",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "CHI002",
+        "ten_vt": "Lưỡi dao DCMT0702",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "CHI003",
+        "ten_vt": "Lưỡi dao TNMG160408",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "HSS001",
+        "ten_vt": "Mũi khoan HSS 10.5mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "HSS002",
+        "ten_vt": "Mũi khoan HSS 6mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MN002",
+        "ten_vt": "Màng Nhựa PVC",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "VB001",
+        "ten_vt": "Van bi Ø60 3 thân - inox",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ONC003",
+        "ten_vt": "Ống nhựa cứng UPVC SCH.40 dài 5.8m phi 3\"",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "IGC001",
+        "ten_vt": "inox 304 gia công chỏm cầu 2 x phi 1000 cao 120",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "IGC002",
+        "ten_vt": "inox 304 gia công chỏm cầu 2.5 x phi 1000 cao 100",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "IGC003",
+        "ten_vt": "inox 304 gia công chỏm cầu 2.0 x phi 1000 cao100",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "IGC004",
+        "ten_vt": "inox 304 gia công chỏm cầu 2 x phi 1000 cao 100",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "IGC005",
+        "ten_vt": "inox 304 gia công ống phi 1000 x 2ly x 860",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "IGC006",
+        "ten_vt": "inox 304 gia công ống phi 1000 x 2ly x 900",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "TLA001",
+        "ten_vt": "Thanh la đúc 3 x 30 x 6000",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "TIN001",
+        "ten_vt": "tấm inox 304 4ly cuốn vòng phi 600",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "IGC007",
+        "ten_vt": "inox 304 gia công ống phi 1000 x 2ly x 100",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "KCA001",
+        "ten_vt": "Kéo cắt ống nước phi 42mm. Hiệu LS+",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KIM001",
+        "ten_vt": "\"Kìm bấm chết 10 250mm, LS310101.",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Hiệu LS\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KIM002",
+        "ten_vt": "\"Kìm cắt điện 6\"\"(011102150). Hiệu",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Berrylion\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PKL001",
+        "ten_vt": "Miếng phun kim loại",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OD20000",
+        "ten_vt": "Ống đong uPVC (20.000)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BOM002",
+        "ten_vt": "Bơm trục vít hiệu High Flow",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TTI001",
+        "ten_vt": "Thiết bị trộn tĩnh inox (SD80F3)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "OD100",
+        "ten_vt": "Ống đong nhựa CC100",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "TTI002",
+        "ten_vt": "Thiết bị trộn tĩnh inox (SD65 F3)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "LĐN004",
+        "ten_vt": "Phe gài trục D78xT0.5xDN70mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TBD002",
+        "ten_vt": "Then bằng B10xH8xL20mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TBD003",
+        "ten_vt": "Then bằng B10xH8xL25mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TTI003",
+        "ten_vt": "Bộ trộn tĩnh inox (H50F4)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "DBV002",
+        "ten_vt": "Đèn báo vòm D16mm 220V Vàng",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VBT001",
+        "ten_vt": "Van bi 3 thân Ø49 - inox",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VBT002",
+        "ten_vt": "Van bi 3 thân Ø34 - inox",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NNI001",
+        "ten_vt": "Nối nhanh Ø34 - inox",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "NNI002",
+        "ten_vt": "Nối nhanh Ø42 - inox",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "NNI003",
+        "ten_vt": "Nối nhanh Ø49 - inox",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "HDD001",
+        "ten_vt": "Hộp đấu điện",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CTS001",
+        "ten_vt": "Chi tiết SUS316-2B xT5",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NGR001",
+        "ten_vt": "\"Nối giảm ren trong nhựa U-PVC 1''>3\/4'' DN25-20,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "đầu nối SxT, chuẩn SCH80 mã SH838-131\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LLK001",
+        "ten_vt": "Lưu lượng kế dạng côn LSZ-25D, 300-3000l\/h",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BDA001",
+        "ten_vt": "Bộ điều áp LR-1\/4-D-MINI-MPA",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBM001",
+        "ten_vt": "Mặt bích mù DN25 - Jis10k",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBR001",
+        "ten_vt": "Mặt bích rỗng DN20 - Ansi150",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBR0002",
+        "ten_vt": "Mặt bích rỗng DN50 - BS4504, PN16",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ODI001",
+        "ten_vt": "Ống đúc D60x3.9mm x L=700mm",
+        "dvt": "Khúc"
+    },
+    {
+        "ma_vt": "DCĐ002",
+        "ten_vt": "Dụng cụ đo áp suất P254 100A 0-10bar",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DCĐ003",
+        "ten_vt": "Dụng cụ đo áp suất P254 63A 0-10bar\/PSI",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THC316",
+        "ten_vt": "Thép không gỉ dạng cuộn 316",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "TKG316",
+        "ten_vt": "Thép không gỉ 316L\/2B 3.0",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "ONC004",
+        "ten_vt": "Ống nhựa cứng UPVC SCH.40 dài 5.8m phi 1\"",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "CRG001",
+        "ten_vt": "Cà rá giảm nhựa UPVC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NRN001",
+        "ten_vt": "Nối ren ngoài nhựa UPVC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NRT001",
+        "ten_vt": "Nối ren trong nhựa UPVC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PTL001",
+        "ten_vt": "\"Phụ tùng lọc nước - Lưu lượng kế dùng để đo lưu lượng nước Model: LZM-25G 20-170LPM, mới 100%,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "(bộ = cái)\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PTL002",
+        "ten_vt": "Phụ tùng lọc nước - Lưu lượng kế đo lưu lượng nước - Flowmeter,code LZS-25E 250-2500LPH, không hoạt động bằng điện. Hàng mới 100% (Cái = Bộ)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ONC005",
+        "ten_vt": "Ống nhựa cứng UPVC SCH.40 dài 5.8m phi 1\/2\"",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "NCT001",
+        "ten_vt": "Nối chữ thập nhựa UPVC phi 1''",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NOIV13",
+        "ten_vt": "Phụ kiện kết nối cho van dạng rắc co. phi 1 in",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NOIV14",
+        "ten_vt": "Phụ kiện kết nối cho van dạng rắc co. phi 1-1\/4 in",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BPL001",
+        "ten_vt": "Bộ Phận làm mát động cơ xe MT\/PA\/40MM - 57004",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "OTT001",
+        "ten_vt": "Ống thép trơn EMT 1\" CVL",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "CDT002",
+        "ten_vt": "Co đúc T trơn EMT 1\" ( Tê nối )",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CND001",
+        "ten_vt": "Co nối (đúc) ống EMT 1\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DNO001",
+        "ten_vt": "Đầu nối ống mềm & EMT 1\" kín nước",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DDO001",
+        "ten_vt": "\"Đầu đỡ ống, nối ống bằng kim loại",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Hammered, 100%\"",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "DHK001",
+        "ten_vt": "\"Đầu hơi khí nén 2 chia răng ngoài.",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Không hiệu\"",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "DTK001",
+        "ten_vt": "\"Đầu tuýp (khẩu) 1\/2 24mm mở đai ốc,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "LS121224. Nhãn hiệu LS+\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTK002",
+        "ten_vt": "\"Đầu tuýp (khẩu) 30mm mở đai ốc",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "(LS122512). Hiệu LS+\"",
+        "dvt": "CÁi"
+    },
+    {
+        "ma_vt": "DVD001",
+        "ten_vt": "Đinh vít dù 8#x50mm (500con\/kg)",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "KEO002",
+        "ten_vt": "Keo dán đa năng Apollp Bond",
+        "dvt": "Chai"
+    },
+    {
+        "ma_vt": "NPK001",
+        "ten_vt": "Nước pha keo \/16kg",
+        "dvt": "Thùng"
+    },
+    {
+        "ma_vt": "KEO003",
+        "ten_vt": "Keo High- temp RTV 32G",
+        "dvt": "Tuýp"
+    },
+    {
+        "ma_vt": "KCK001",
+        "ten_vt": "Kéo cắt kim loại 10''",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MLD001",
+        "ten_vt": "\"Mỏ lết dài 15 bằng sắt dùng để vặn, sửa",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "chữa\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TGB001",
+        "ten_vt": "\"Thước góc 300mm (070702300). Hiệu",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Berrylion\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BTK001",
+        "ten_vt": "Bộ tuýp ( khẩu) mở đai ốc, bộ 10 cái,",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "TKC001",
+        "ten_vt": "\"Thước kéo cuộn 2 mặt 5m, LS400402.",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Nhãn hiệu LS+\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TKC002",
+        "ten_vt": "\"Thước kéo cuộn 2 mặt 7m5, LS400404.",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "Hiệu LS+\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BLD001",
+        "ten_vt": "Ba lô đựng dụng cụ màu đen viền xanh Veto Tech Pac Special OPS Mã sản phẩm VPP10857",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBM002",
+        "ten_vt": "Mặt bích mù DN150",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBM003",
+        "ten_vt": "Mặt bích mù DN80",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KHI001",
+        "ten_vt": "Khí Argon 40L",
+        "dvt": "Bình"
+    },
+    {
+        "ma_vt": "KHI002",
+        "ten_vt": "Khí Co240L",
+        "dvt": "Bình"
+    },
+    {
+        "ma_vt": "ODI002",
+        "ten_vt": "Ống inox đúc 34",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "ODI003",
+        "ten_vt": "Ống inox đúc 27",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "ODI004",
+        "ten_vt": "Ống inox đúc 21",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "CPVC001",
+        "ten_vt": "\"Van nhựa DN25 CPVC EN 1092 PN10, Type",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "546 Pro, mã hàng:163546384, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC002",
+        "ten_vt": "\"Van một chiều bằng nhựa PVC - C DN25 type",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "305, mã hàng 163 305 304, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC003",
+        "ten_vt": "\"Van nhựa DN15 CPVC EN 1092 PN10, Type",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "546 Pro, mã hàng:163546382, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC004",
+        "ten_vt": "\"Van van một chiều bằng nhựa PVC - C DN15",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "type 562, mã hàng: 163 562 002, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC005",
+        "ten_vt": "\"T nhựa DN 25 CPVC, mã hàng: 723 200 108,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC006",
+        "ten_vt": "\"Co nhựa DN25 CPVC, mã hàng: 723 100 108,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC007",
+        "ten_vt": "\"Mặt bích nhựa DN15 PVC-C, mã hàng: 723",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "510 206, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC008",
+        "ten_vt": "\"T nhựa DN15 CPVC, mã hàng: 723 200 106,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC009",
+        "ten_vt": "\"Co nhựa DN15 CPVC, mã hàng: 723 100 106,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC010",
+        "ten_vt": "\"Nắp chụp PVC-C 32 x 20, mã hàng: 723 900",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "342, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC011",
+        "ten_vt": "\"Mặt bích nhựa PVC-C DN15, mã hàng 723 790",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "106, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC012",
+        "ten_vt": "\"Mặt bích nhựa PVC-C DN25, mã hàng:",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "723790108, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC013",
+        "ten_vt": "\"Mặt bích nhựa DN25 PP EN 1092, mã hàng:",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "727 700 208, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC014",
+        "ten_vt": "\"Mặt bích nhựa DN15 PP EN 1092, mã hàng:",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "727 700 206, hãng GF\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CPVC015",
+        "ten_vt": "Mặt bích bằng nhựa PVC-U DN20, PN10",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TAM001",
+        "ten_vt": "tấm inox 304 20 x 200 x 190",
+        "dvt": "Tấm"
+    },
+    {
+        "ma_vt": "ONG001",
+        "ten_vt": "Ống inox 304 114 x 4",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "CAY001",
+        "ten_vt": "Cây đặc inox sus 304: 101 x 6000",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "TTR001",
+        "ten_vt": "thanh tròn 304-50mm",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "GA4001",
+        "ten_vt": "Giaấy trắng A4 70",
+        "dvt": "Ream"
+    },
+    {
+        "ma_vt": "BBI001",
+        "ten_vt": "Bút bi TL007",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "PTN001",
+        "ten_vt": "Phân trang nhựa 10 số",
+        "dvt": "Xấp"
+    },
+    {
+        "ma_vt": "PIN001",
+        "ten_vt": "Pin  tiểu",
+        "dvt": "Viên"
+    },
+    {
+        "ma_vt": "GIAY002",
+        "ten_vt": "Giấy decal",
+        "dvt": "Xấp"
+    },
+    {
+        "ma_vt": "GIAY003",
+        "ten_vt": "Giấy màu 160 A4",
+        "dvt": "Xấp"
+    },
+    {
+        "ma_vt": "BUT001",
+        "ten_vt": "Bút dạ quang Hl003",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "BIA001",
+        "ten_vt": "Bìa lỗ 400G",
+        "dvt": "Xấp"
+    },
+    {
+        "ma_vt": "GAT001",
+        "ten_vt": "Găng tay len 60G",
+        "dvt": "Đôi"
+    },
+    {
+        "ma_vt": "GGV001",
+        "ten_vt": "Giấy giáp vải dùng để đánh bóng bề mặt kim loại số 1 (40m\/ cuộn)",
+        "dvt": "Tờ"
+    },
+    {
+        "ma_vt": "DHK002",
+        "ten_vt": "Dũa hợp kim 3T",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DUA001",
+        "ten_vt": "Dũa bảng 32001",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BLG001",
+        "ten_vt": "Bộ lục giác Pro'skit HW-229B",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "H15S",
+        "ten_vt": "Thiết bị trộn tĩnh Upvc (H15S2)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "OD200",
+        "ten_vt": "Phụ kiện đường ống (Ống đong 200ml)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "LD10NBL",
+        "ten_vt": "Lưỡi dao không đốt cho dao S (KDS SB-10BNL)",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "DRG2053",
+        "ten_vt": "2053_Dao rọc giấy_Màu bạc E (9mm)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BNL250",
+        "ten_vt": "Bao nilong W250xL350mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CTJK451",
+        "ten_vt": "Công tắc nguồn DC CHINT JK451",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NCFL19",
+        "ten_vt": "\"Bộ nắp chụp cọc bình ắc quy FL19-20-38-",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "55\"",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "TEH001",
+        "ten_vt": "Tê hàn DN100-SCH40- inox",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBI005",
+        "ten_vt": "Mặt bích inox 304 Jis 10K 16''",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BGT001",
+        "ten_vt": "\"Bộ giảm tốc Transtecno 1.5Kw 4P B5 CMG032 tỷ số",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "truyền 1\/30.57\"",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "BGT002",
+        "ten_vt": "\"Bộ giảm tốc Transtecno 1.5Kw 4P B5 biến tần",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "CMP090\/090 tỷ số truyền 1\/90\"",
+        "dvt": "bộ"
+    },
+    {
+        "ma_vt": "PCN001",
+        "ten_vt": "Phích cắm công nghiệp, Dòng điện: 16A, Model 013",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PCN002",
+        "ten_vt": "Ổ cắm công nghiệp di động, Dòng điện: 16A, Model 213",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PCN003",
+        "ten_vt": "Phích cắm công nghiệp, Dòng điện: 32A, Model 025A",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐHC001",
+        "ten_vt": "Đồng hồ bấm giây Casio HS-3C",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PCL001",
+        "ten_vt": "Phễu cấp liệu",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "GCH001",
+        "ten_vt": "Gia công hàn bồn inox",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ONC001",
+        "ten_vt": "Ống nhựa cứng trong suốt UPVC SCH.40 dài 3m phi 1-1\/4\"",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "LRG001",
+        "ten_vt": "2012- Lưỡi dao rọc giấy- cỡ nhỏ màu bạc-E",
+        "dvt": "10 chiếc\/ hộp"
+    },
+    {
+        "ma_vt": "CVV001",
+        "ten_vt": "Cáp điện CVV 4x1.5-300\/500V",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "DCV001",
+        "ten_vt": "Dây điện CV 2.5- 0,6\/1kv",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "CDN001",
+        "ten_vt": "Côc đo nhớt Zahn",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DDN001",
+        "ten_vt": "Dụng cụ đóng đai nhựa size 19mm (1 tăng+ 1 kẹp)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "DCL001",
+        "ten_vt": "Dây dù cường lực D16",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "QĐT001",
+        "ten_vt": "Quạt đứng CN loại hướng trục model MS-750",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THL001",
+        "ten_vt": "Thước lá inox mạ nhũ bạc 300*19*0,8mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THL002",
+        "ten_vt": "Thước lá inox mạ nhũ bạc 600*25*0,8mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CVV002",
+        "ten_vt": "Cáp điện CVV 3x1.5-300\/500V",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "MCB001",
+        "ten_vt": "\"Máy cân bằng Laser Hiệu BENTEC,",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "model BT8505G\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKP001",
+        "ten_vt": "\"Máy khoan pin Hiệu BENTEC, model",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "BT16-10\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MVO001",
+        "ten_vt": "\"Máy vặn ốc vít Hiệu BENTEC, model",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "BT21-450W\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKD001",
+        "ten_vt": "\"Mũi khoan đa năng 4 cạnh chuôi lục giác",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "10mm\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKD002",
+        "ten_vt": "\"Mũi khoan đa năng 4 cạnh chuôi lục giác",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "12mm\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MKD003",
+        "ten_vt": "\"Mũi khoan đa năng 4 cạnh chuôi lục giác",
+        "dvt": ""
+    },
+    {
+        "ma_vt": "",
+        "ten_vt": "8.0mm\"",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VMC001",
+        "ten_vt": "Van một chiều trong, kiểu lọc chữ Y, PVC\/EPDM 1\"DN25 mã EY-151-010",
+        "dvt": "Chiếc"
+    },
+    {
+        "ma_vt": "ONG002",
+        "ten_vt": "Ống 21x1.3x4m",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "PVC-C001",
+        "ten_vt": "Ống bằng nhựa Cứng PVC-C DN15",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "PVC-C002",
+        "ten_vt": "Ống bằng nhựa Cứng PVC-C DN25",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "PVC-C003",
+        "ten_vt": "Nối thẳng PVC-C áp suất PN16, kích 20mmx15mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PVC-C004",
+        "ten_vt": "Nối thẳng PVC-C áp suất PN16, kích 32mmx25mm",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PVC-C005",
+        "ten_vt": "Co 90 độ PVC-C",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CLN001",
+        "ten_vt": "Cột Lọc Nước FRP Tank 844 màu trắng",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CAT001",
+        "ten_vt": "CÁt lọc",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "SOI001",
+        "ten_vt": "Sỏi lọc",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "THA001",
+        "ten_vt": "Than hoạt tính",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "BAC002",
+        "ten_vt": "Bạc đạn SKF 6207",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TUI001",
+        "ten_vt": "Túi zip chỉ đỏ 25*35",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "MAY001",
+        "ten_vt": "Máy hàn ống nhựa PTWT215002",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐLE001",
+        "ten_vt": "Đèn LED báo nguồn điện, model: N-809-G-220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ĐLE002",
+        "ten_vt": "Đèn LED báo nguồn điện, model: N-803-G-220V",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "PCK001",
+        "ten_vt": "Phốt cơ khí",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DW1620",
+        "ten_vt": "Công tắc (Công tắc chuyển mạch - CAM SWITCH)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CDI001",
+        "ten_vt": "Cổ dê inox (phi 28mm)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CDI002",
+        "ten_vt": "Cổ dê inox (phi 16mm)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DVT001",
+        "ten_vt": "Đinh vít tôn gỗ 12#2'' (1kg\/ bịch)",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "DVT002",
+        "ten_vt": "Đinh vít tôn gỗ 12#3'' (1kg\/ bịch)",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "DRT001",
+        "ten_vt": "Dây rút (8x300mm)",
+        "dvt": "Bịch"
+    },
+    {
+        "ma_vt": "KVC001",
+        "ten_vt": "Khung van cửa vuông.",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "OD4000",
+        "ten_vt": "Ống đong nhựa CC4000",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "SON001",
+        "ten_vt": "Sơn BT xám -3kg",
+        "dvt": "Bình"
+    },
+    {
+        "ma_vt": "BOM003",
+        "ten_vt": "Bơm hóa chất GM0005PRAMNNZ",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BOM004",
+        "ten_vt": "BƠm hóa chất GM0050PRAMNNZ",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "VAT001",
+        "ten_vt": "Van an toàn 1\/2'' inch, PVC",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BGC001",
+        "ten_vt": "Bộ giảm chấn đầu ra của bơm",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BKT001",
+        "ten_vt": "Bộ kiểm tra áp suất cho bộ giảm chấn",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "BMB001",
+        "ten_vt": "Bộ màng bơm",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "VKT001",
+        "ten_vt": "Bộ van kiểm tra (Van một chiểu)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "SON003",
+        "ten_vt": "Sơn Alkyd Yamamha 2,8kg",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "OIN002",
+        "ten_vt": "Ống inox 304 168",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "VDI001",
+        "ten_vt": "Vê đúc inox 304 40x4.0",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "DNR001",
+        "ten_vt": "Đầu nối ren ngoài 21-10",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TAN001",
+        "ten_vt": "Đinh tán M10",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "MBM001",
+        "ten_vt": "Mặt bích mù inox 304 PN16 6''",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MBI006",
+        "ten_vt": "Mặt bích inox jis 10K 16''",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CLE001",
+        "ten_vt": "Cờ lê 2 đầu vòng 17*19- YETT",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TNV001",
+        "ten_vt": "Tuốc nơ vít 2 đầu 6*100mm- LIWIN",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "SIL001",
+        "ten_vt": "X'traseal keo Silicone S-A1",
+        "dvt": "Ống"
+    },
+    {
+        "ma_vt": "CTH001",
+        "ten_vt": "Chữ thập 114",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "THO001",
+        "ten_vt": "Thỏ 114",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "ODD003",
+        "ten_vt": "Ống đồng dđỏ phi 10x1x3000mm",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "KNB001",
+        "ten_vt": "Kết nối bồn (Inox)",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "CAN005",
+        "ten_vt": "Can nhựa 5lit",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "REL001",
+        "ten_vt": "Relay đế tròn KOSUN QJ001 12VDC 100A-Cn",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BGĐ001",
+        "ten_vt": "Bọ góc đen",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "CN002",
+        "ten_vt": "Co nhiệt D14mm đen",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "GCS001",
+        "ten_vt": "Giăng cao su tròn",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DLG001",
+        "ten_vt": "Đồng lục giác vàng phi 10mm",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "DLG002",
+        "ten_vt": "Đồng lục giác vàng phi 12mm",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "DTR001",
+        "ten_vt": "Đồng cây vàng phi 12",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "DLG003",
+        "ten_vt": "Đồng lục giác vàng phi 22mm",
+        "dvt": "Mét"
+    },
+    {
+        "ma_vt": "LG6001",
+        "ten_vt": "Lục giác 6",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC001",
+        "ten_vt": "Mũi khoan L500 2.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC002",
+        "ten_vt": "Mũi khoan L500 4.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC003",
+        "ten_vt": "Mũi khoan L500 6.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC004",
+        "ten_vt": "Mũi khoan L500 5.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC005",
+        "ten_vt": "Mũi khoan L500 7.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC006",
+        "ten_vt": "Mũi khoan L500 8.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC007",
+        "ten_vt": "Mũi khoan L500 9.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "MNC008",
+        "ten_vt": "Mũi khoan L500 16.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTM001",
+        "ten_vt": "DT- móc lỗ 8",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTM002",
+        "ten_vt": "DT- móc ren 8",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DTM003",
+        "ten_vt": "DT- móc ren 10",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DP6001",
+        "ten_vt": "Day phay 6-4F",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DP25001",
+        "ten_vt": "Day phay 25-4F",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "TARO001",
+        "ten_vt": "Taro 12x1.75",
+        "dvt": "Bộ"
+    },
+    {
+        "ma_vt": "MK018",
+        "ten_vt": "Mũi khoan 18.0",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "DL001",
+        "ten_vt": "Dẻ lau",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "NCCĐM6",
+        "ten_vt": "Nắp chụp cách điện",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "SON004",
+        "ten_vt": "Sơn Interzinc 5265, green grey",
+        "dvt": "Lít"
+    },
+    {
+        "ma_vt": "SON005",
+        "ten_vt": "Sơn Intergard 475HS, surf grey",
+        "dvt": "Lít"
+    },
+    {
+        "ma_vt": "SON006",
+        "ten_vt": "Sơn Interthane 990, Ral 9005",
+        "dvt": "Lít"
+    },
+    {
+        "ma_vt": "DM005",
+        "ten_vt": "Dung môi GTA415",
+        "dvt": "Lít"
+    },
+    {
+        "ma_vt": "DM006",
+        "ten_vt": "Dung môi GTA007",
+        "dvt": "Lít"
+    },
+    {
+        "ma_vt": "MH001",
+        "ten_vt": "Màn hình MT8072iP",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CTH002",
+        "ten_vt": "Côn thu CPVC 1''> 1\/2'' DN25-15, chuẩn SCH80 mã SH829-130C",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "CTH003",
+        "ten_vt": "Côn thu CPVC 4''> 2'' DN100-50, chuẩn SCH80 mã SH829-420C",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NG005",
+        "ten_vt": "Nối giảm CPVC 2''> 1\/2 DN50-15, phụ kiện nối ống CPVC, chuẩn SCH80 mã SH837-247C",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KEO724",
+        "ten_vt": "Keo dán ống nhựa CPVC",
+        "dvt": "Hộp"
+    },
+    {
+        "ma_vt": "LLK006",
+        "ten_vt": "Lưu lượng kế dạng côn LZS-15 (60-600l\/h)",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "QHI001",
+        "ten_vt": "Que hàn inox Gemini G308 D2.5 12kg\/ thùng",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "BKE001",
+        "ten_vt": "Băng keo (178,,x12m) # băng keo trong",
+        "dvt": "Cuộn"
+    },
+    {
+        "ma_vt": "BLD002",
+        "ten_vt": "Bút lông dầu",
+        "dvt": "Cây"
+    },
+    {
+        "ma_vt": "PIN002",
+        "ten_vt": "Pin tiểu",
+        "dvt": "Viên"
+    },
+    {
+        "ma_vt": "THEP001",
+        "ten_vt": "Thép I 120x6m",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "THEP002",
+        "ten_vt": "Thép hình U100",
+        "dvt": "Kg"
+    },
+    {
+        "ma_vt": "VANI001",
+        "ten_vt": "Van bi tay gạt inox",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "NRI001",
+        "ten_vt": "Nối ren inox 304 DN20-L= 100mm",
+        "dvt": "Khúc"
+    },
+    {
+        "ma_vt": "DCD001",
+        "ten_vt": "Động cơ điện 4KW",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "BTA001",
+        "ten_vt": "Biến tần ATV310HD15N4E 15kW 3 pha",
+        "dvt": "Cái"
+    },
+    {
+        "ma_vt": "KĐT001",
+        "ten_vt": "Khởi động từ LC1D09M7",
+        "dvt": "Cái"
+    }
+]

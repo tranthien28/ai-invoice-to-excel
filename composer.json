@@ -1,0 +1,7 @@
+{
+    "name": "ai/invoice-processor",
+    "description": "AI Invoice to Excel Processor",
+    "require": {
+        "phpoffice/phpspreadsheet": "^2.1"
+    }
+}
